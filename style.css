@@ -42,6 +42,3 @@
 .profile-btn:hover {
     background-color: #e2e8f0;
 }
-```[cite: 15]
-
-*(Note: Save your uploaded photo in the same folder as `profile.jpg`, or update the `src="profile.jpg"` attribute in `index.html` to match your actual image filename).*
